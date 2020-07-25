@@ -4,7 +4,7 @@
 
 You have 5 Seconds to see the question before seeing the answers.\
 You have additional 25 Seconds to answer the question before the Timer runs out.\
-If you answer was correct you get the energy corresponding to this Tier.\
+If you answer was correct you get the energy corresponding to this Tier.
 
 ## Question Tiers  
 
