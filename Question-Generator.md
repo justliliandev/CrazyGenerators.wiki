@@ -1,5 +1,3 @@
-# Question Generator
-
 ## Function
 
 You have 5 Seconds to see the question before seeing the answers.\
