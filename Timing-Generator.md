@@ -6,15 +6,14 @@ Your Ping gets calculated out of this equation, so players with a high ping, can
 
 ## Energy formula
 t = Amount of time in ticks\
-for the first second the formula is 15000-500t\
-for the last second the formula is 5000-250t\
+15000 - 10000*sqrt(t/10)
 after that a value is multiplied\
-the value is based on previous times and can be a maximum of 8\
-If you click in the first second the value gets doubled\
+The value gets incremented every succesfull time to a maximum of 8\
+The value will be set to 1 if you dont click correct
 
 ## Timings
-You have 2 Seconds for clicking on the Button, while the indication Box is green.\
-The Box turns green after 15 to 25 seconds after the previous timing reset
+You have 1 Second for clicking on the Button, while the indication Box is green.\
+The Box turns green after 10 to 25 seconds after the previous timing reset
 
 ### Timing Reset
 The timings will resets if one of the following things occur
